@@ -6,10 +6,10 @@ Vítejte v oficiální dokumentaci serveru **Lyxy SMP**. Najdete zde všechny po
 
 ## 📌 Základní informace
 
-* **IP Adresa:** `play.lyxysmp.cz` *(uprav podle své IP)*
-* **Verze:** `1.20.x` *(doplň správnou verzi)*
-* **Discord:** [Připojit se na Discord](https://discord.gg/vas-odkaz)
-* **Mapa:** [Dynmapa / Webmapa](https://mapa.lyxysmp.cz)
+* **IP Adresa:** lyxy.skailarhost.com
+* **Verze:** Verzi jakou chceš doporučená 26.2
+* **Discord:** https://discord.gg/K9qr5vVbH
+
 
 ---
 
