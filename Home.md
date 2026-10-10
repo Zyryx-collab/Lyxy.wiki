@@ -1,8 +1,13 @@
 <img width="152" height="110" alt="image" src="https://github.com/user-attachments/assets/aba807eb-85e5-4a82-bc56-3570aae0a241" />
+
 📌 Základní informace
+
 IP Adresa: lyxy.skailarhost.com
+
 Verze: Jakou chceš
+
 Discord:https://discord.gg/w6kVGmdCF
+[text](url)
 
 🤝 Komunita a Podpora
 
